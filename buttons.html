@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buttons custom</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .btn{
+            background: hsl(0, 0%, 90% );
+            border: 1px solid hsl(0, 0%, 70%);
+            padding: 5px 15px;
+            border-radius: 3.7px;
+            outline: none;
+            cursor: pointer;
+        }
+        .btn:hover,.btn:focus{
+            background-color: hsl(0, 0, 80%);
+            box-shadow: 0 0 5px hsl(0, 0%, 70%);
+   }    .btn-prim{
+        background-color: blueviolet;
+        color: white;
+        border-color: hsl(271, 60%, 46%);
+   }
+   .btn-prim:hover ,.btn-prim:focus{
+    background-color: blueviolet;
+    box-shadow: 0 0 5px blueviolet;
+   }
+       .btn-acc{
+        background-color:rgb(62, 62, 203);
+        color: white;
+        border-color: hsl(230, 59%, 38%);
+   }
+   .btn-acc:hover ,.btn-acc:focus{
+    background-color: rgb(30, 30, 148);
+    box-shadow: 0 0 5px rgb(44, 44, 168);
+   }
+
+
+
+
+    </style>
+</head>
+<body>
+    <button class="btn">Default</button>
+    <button class="btn btn-prim">Primary</button>
+    <button class="btn btn-acc">Accent</button>
+    <button>Danger</button>
+    <button>Large</button>
+    <button>Small</button>
+    <button>Pill</button>
+    <button>Custom</button>
+</body>
+</html>

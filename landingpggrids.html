@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Gilroy;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+
+        }
+
+        .main {
+            width: 100%;
+            height: 100%;
+            background-color: rgb(232, 225, 218);
+            display: grid;
+            grid-template-columns: 25% 25% 50%;
+            grid-template-rows: 30% 50% 20%;
+        }
+
+        #lefttopleft {
+            background-color: crimson;
+        }
+
+        #lefttopright {
+            background-color: brown;
+        }
+
+        #leftcenter {
+            background-color: aqua;
+            grid-column: 1/3;
+        }
+
+        #leftbottom {
+            background-color: chartreuse;
+            grid-column: 1/3;
+        }
+
+        #right {
+            background-color: blueviolet;
+            grid-column: 3;
+            grid-row: 1/4;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div id="lefttopleft"></div>
+        <div id="lefttopright"></div>
+        <div id="leftcenter"></div>
+        <div id="leftbottom"></div>
+        <div id="right"></div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Gilroy;
+        }
+
+        h2 {
+            font-family: helvetica;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+
+        }
+
+        .main {
+            display: flex;
+            width: 100%;
+            height: 100%;
+        }
+
+        .left {
+            width: 75%;
+            height: 100%;
+
+        }
+
+        .right {
+            width: 25%;
+            height: 100%;
+
+        }
+
+        .left .ltop {
+            width: 100%;
+            height: 70%;
+            background-image: url(https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            background-size: cover;
+            background-position: center bottom;
+            position: relative;
+
+        }
+
+        .left .lbottom {
+            width: 100%;
+            height: 30%;
+            background-color: rgb(41, 39, 39);
+            padding: 70px 200px;
+        }
+
+        .right .rtop {
+            width: 100%;
+            height: 70%;
+            background-color: beige;
+        }
+
+        .right .rbottom {
+            width: 100%;
+            height: 30%;
+            background-image: url(https://images.unsplash.com/photo-1509928015542-fcc9b3bcd048?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            background-size: cover;
+            background-position: center right;
+            display: flex;
+            justify-content: space-around;
+            position: relative;
+            align-items: end;
+            padding-bottom: 27px;
+
+        }
+
+        .lbottom .lbtmcontent {
+            width: 100%;
+
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .lbtmcontent .lbtmcntntleft {
+            width: 45%;
+            height: 100%;
+
+        }
+
+        .lbtmcontent .lbtmcntntright {
+            width: 45%;
+            height: 100%;
+
+        }
+
+        .lbtmcntntleft h1,
+        p {
+            color: aliceblue;
+        }
+
+        .lbtmcntntleft p {
+            font-size: 14px;
+            margin-top: 13px;
+            width: 70%;
+        }
+
+        .lbtmcntntright {
+            color: aliceblue;
+        }
+
+        .relemcntnt {
+            display: flex;
+        }
+
+        .relemtxt {
+            margin-left: 17px;
+        }
+
+        .relemtxt h6 {
+            opacity: .6;
+            font-weight: 500;
+        }
+
+        .relem {
+            display: flex;
+            justify-content: space-between;
+            padding-right: 80px;
+            margin-top: 20px;
+        }
+
+        .rtop {
+            display: flex;
+            flex-direction: column;
+            padding: 80px;
+            position: relative;
+        }
+
+        .rtop a {
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .rtop #selectp {
+            margin-left: 20px;
+            position: relative;
+
+        }
+
+        .rtop #selectp::before {
+            content: " ";
+            position: absolute;
+            left: -20px;
+            top: 50%;
+            transform: translate(0, -50%);
+            width: 10px;
+            height: 2px;
+            background-color: black;
+
+        }
+
+        .icons {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            padding: 74px;
+            position: absolute;
+            top: 0px;
+            right: 0px;
+        }
+
+        .icons i {
+            font-size: 15px;
+        }
+
+        .rleftdesign {
+            width: 150px;
+            height: 150px;
+            background-image: url(https://images.unsplash.com/photo-1543351611-58f69d7c1781?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            background-position: bottom;
+            background-size: cover;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+        .rleftdesign .overlay {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.193);
+        }
+
+        .rleftdesign i {
+            color: aliceblue;
+            font-size: 20px;
+            background-color: rgba(0, 0, 0, 0.321);
+            width: 40px;
+            height: 40px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+        }
+
+        .rightbtmdesign {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 255, 255, 0.46);
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+
+        .rightbtmdesign i {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+        }
+
+        .rbottom .box {
+            width: 90%;
+            height: 94px;
+            background-color: rgba(255, 255, 255, 0.521);
+            position: absolute;
+            padding-left: 10px;
+
+        }
+
+        .box h3 {
+            font-size: 16px;
+        }
+
+        .box p {
+            color: black;
+            font-size: 12px;
+            width: 70%;
+            margin-left: 5px;
+            opacity: .7;
+        }
+
+        .box i {
+            font-size: 20px;
+
+        }
+
+        .box:hover {
+            background-color: rgba(0, 0, 0, 0.347);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="left">
+            <div class="ltop">
+                <div class="rightbtmdesign">
+                    <i class="ri-arrow-up-line"></i>
+                </div>
+            </div>
+            <div class="lbottom">
+                <div class="lbtmcontent">
+                    <div class="lbtmcntntleft">
+                        <h1>ONIX FUTSAL</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non recusandae aliquam labore quidem
+                            hic molestiae ipsa quae inventore corporis. Animi illo neque laudantium?</p>
+                    </div>
+                    <div class="lbtmcntntright">
+                        <h4>Basics</h4>
+                        <div class="relem">
+                            <div class="relemcntnt">
+                                <i class="ri-sun-foggy-fill"></i>
+                                <div class="relemtxt">
+                                    <h4>Light</h4>
+                                    <h6>Lorem ipsum dolor sit.</h6>
+                                </div>
+                            </div>
+                            <div class="relemcntnt">
+                                <i class="ri-football-fill"></i>
+                                <div class="relemtxt">
+                                    <h4>Area</h4>
+                                    <h6>Lorem ipsum dolor sit.</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relem">
+                            <div class="relemcntnt">
+                                <i class="ri-money-dollar-circle-fill"></i>
+                                <div class="relemtxt">
+                                    <h4>Price</h4>
+                                    <h6>Lorem ipsum dolor sit.</h6>
+                                </div>
+                            </div>
+                            <div class="relemcntnt">
+                                <i class="ri-map-pin-time-fill"></i>
+                                <div class="relemtxt">
+                                    <h4>Time</h4>
+                                    <h6>Lorem ipsum dolor sit.</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="rtop">
+                <div class="icons">
+                    <i class="ri-menu-line"></i>
+                    <i class="ri-search-line"></i>
+                </div>
+                <a href="#">home</a><a href="#" id="selectp">pricing</a><a href="#">about us</a><a href="#">contact
+                    us</a><a href="#">Adventure</a>
+                <div class="rleftdesign">
+                    <i class="ri-arrow-right-fill"></i>
+                    <div class="overlay"></div>
+                </div>
+
+            </div>
+            <div class="rbottom">
+                <div class="box">
+                    <h2>BOOK NOW <i class="ri-arrow-right-line"></i></h2>
+                    <h3>Lorem ipsum dolor sit.</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque exercitationem, aut quaerat
+                        inventore unde quisquam?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
